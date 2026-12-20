@@ -1,0 +1,4 @@
+.DS_Store
+.framepin/
+node_modules/
+*.log

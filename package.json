@@ -1,0 +1,36 @@
+{
+  "name": "framepin",
+  "version": "0.1.0",
+  "description": "Zero-dependency dark cinema review & annotation stage for AI Agents (Codex, Antigravity, Claude Code, Cursor). Type-to-pause video notes, pixel-accurate coordinate pins, automatic scene rail, global feedback, and MCP/Skill support.",
+  "type": "module",
+  "license": "MIT",
+  "author": "Dao123xx",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Dao123xx/framepin.git"
+  },
+  "bin": {
+    "framepin": "./bin/framepin.mjs"
+  },
+  "files": [
+    "bin/",
+    "lib/",
+    "skill/",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "keywords": [
+    "ai-agent",
+    "mcp",
+    "codex",
+    "claude-code",
+    "antigravity",
+    "video-review",
+    "annotation",
+    "creative-agent",
+    "agent-skill"
+  ]
+}

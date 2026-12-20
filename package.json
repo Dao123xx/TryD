@@ -1,5 +1,5 @@
 {
-  "name": "framepin",
+  "name": "tryd",
   "version": "0.1.0",
   "description": "Zero-dependency dark cinema review & annotation stage for AI Agents (Codex, Antigravity, Claude Code, Cursor). Type-to-pause video notes, pixel-accurate coordinate pins, automatic scene rail, global feedback, and MCP/Skill support.",
   "type": "module",
@@ -7,10 +7,10 @@
   "author": "Dao123xx",
   "repository": {
     "type": "git",
-    "url": "https://github.com/Dao123xx/framepin.git"
+    "url": "https://github.com/Dao123xx/TryD.git"
   },
   "bin": {
-    "framepin": "./bin/framepin.mjs"
+    "tryd": "./bin/tryd.mjs"
   },
   "files": [
     "bin/",

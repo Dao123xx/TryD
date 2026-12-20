@@ -1,18 +1,18 @@
 ---
-name: framepin
+name: tryd
 description: "Launch a dark cinema local review & annotation stage for videos and images. Use whenever a creator needs to review video cuts or generated images, drop type-to-pause timestamped notes, pin exact (x, y) screen coordinates, jump across auto-detected shots, or submit global feedback as structured JSON back to the agent."
 ---
 
-# FramePin — Local Review & Annotation Stage for AI Agents
+# TryD — Local Review & Annotation Stage for AI Agents
 
-Use `framepin` whenever the user wants to visually review, annotate, or approve generated images or video cuts instead of manually typing vague descriptions like "around second 8 top-left".
+Use `tryd` (TryD) whenever the user wants to visually review, annotate, or approve generated images or video cuts instead of manually typing vague descriptions like "around second 8 top-left".
 
 ## Core Workflow
 
 1. **Launch the interactive review stage**:
    - Via CLI:
      ```bash
-     framepin review ./path/to/cut.mp4 ./path/to/keyframe.png
+     tryd review ./path/to/cut.mp4 ./path/to/keyframe.png
      ```
    - Or via MCP tool: `open_review_stage` with `{ "files": ["./path/to/cut.mp4"] }`.
 2. **Wait for human submission**:
@@ -28,5 +28,5 @@ Use `framepin` whenever the user wants to visually review, annotate, or approve 
 ## Extra 0-Token Command
 - Detect shot boundaries before recutting or analyzing a reference video:
   ```bash
-  framepin scenes ./video.mp4
+  tryd scenes ./video.mp4
   ```

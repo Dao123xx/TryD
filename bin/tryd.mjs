@@ -34,17 +34,17 @@ function parseFlags(argv) {
 }
 
 function printHelp() {
-  console.log(`framepin — Zero-dependency dark cinema review & annotation stage for AI Agents
+  console.log(`TryD (tryd) — Zero-dependency dark cinema review & annotation stage for AI Agents
 
 Usage:
-  framepin review <file1> [file2 ...] [--port 0] [--no-open] [--cwd dir]
+  tryd review <file1> [file2 ...] [--port 0] [--no-open] [--cwd dir]
                                    Launch local review UI (type-to-pause, coordinate pins, scene rail, global notes)
-  framepin scenes <video>          Detect shot/scene boundaries via FFmpeg (0 LLM tokens)
-  framepin frame <video> --at <sec> --out <out.jpg>
+  tryd scenes <video>              Detect shot/scene boundaries via FFmpeg (0 LLM tokens)
+  tryd frame <video> --at <sec> --out <out.jpg>
                                    Extract an exact frame snapshot
-  framepin mcp                     Start standard MCP Server over stdio (Codex / Antigravity / Claude Code / Cursor)
-  framepin install [--copy]        Install Agent Skill into Codex / Antigravity / Claude Code and print MCP config
-  framepin doctor                  Verify ffmpeg / ffprobe / node availability
+  tryd mcp                         Start standard MCP Server over stdio (Codex / Antigravity / Claude Code / Cursor)
+  tryd install [--copy]            Install Agent Skill into Codex / Antigravity / Claude Code and print MCP config
+  tryd doctor                      Verify ffmpeg / ffprobe / node availability
 `)
 }
 
@@ -100,7 +100,7 @@ async function main() {
   if (cmd === "frame") {
     const file = positional[0]
     if (!file || flags.at == null || !flags.out) {
-      throw new Error("Usage: framepin frame <video> --at <sec> --out <out.jpg>")
+      throw new Error("Usage: tryd frame <video> --at <sec> --out <out.jpg>")
     }
     const output = extractFrame(file, Number(flags.at), flags.out)
     outJson({ ok: true, input: path.resolve(file), atSec: Number(flags.at), output })
@@ -121,7 +121,7 @@ async function main() {
     return
   }
 
-  throw new Error(`Unknown command: ${cmd} (run "framepin --help")`)
+  throw new Error(`Unknown command: ${cmd} (run "tryd --help")`)
 }
 
 main().catch((err) => {
